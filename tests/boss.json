@@ -3,9 +3,9 @@
   "description": "Tests for horse-helmet middleware",
   "version": "1.0.0",
   "homepage": "https://github.com/regyssilveira/horse-helmet",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "dependencies": {
     "github.com/hashload/horse": "^3.1.0",
-    "github.com/viniciussanchez/restrequest4d": "^3.2.0"
+    "github.com/viniciussanchez/RESTRequest4Delphi": "^3.0.0"
   }
 }
